@@ -1,0 +1,52 @@
+<!-- dom:document object Model.manupulation.3types-getelement by class,getelement by id,getelement by tag.dynamic Change. -->
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>change image</h1>
+    <img src="uma.jpg"id='img1'style="width:100px">
+    <button type="button"onclick="document.getElementById('img1').src='uma1.jpg'">
+        click
+    </button>
+</body>
+</html> -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button id="btn">click me</button>
+        <h1>click example</h1>
+        <div id="para">
+            <p>uma krishnaveni akula studying btech.
+                </p>
+        </div>
+</body>
+<script>
+    let btn1=d0cument.getElementById('btn');
+    function btn_click(){
+        document.body.style.backgroundColor='blue';
+        document.body.style.Color='white';
+        console.log('button submitted');
+    }
+    btn1.addEventListener('click',btn_click);
+    let para1=document.getElementById('para');
+    para1.addEventListener('mouseover',()=>{
+        para1.style.backgroundColor='green';
+        para1.style.fontsize='2em';
+    })
+    para1.addEventListener('mouseout',()=>{
+        para1.style.backgroundColor='white';
+        para1.style.fontsize='1em';
+        para1.style.color='red';
+    })
+</script>
+</html>
